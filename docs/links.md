@@ -64,6 +64,14 @@ hide:
 
     [:octicons-arrow-right-24: 过去看看](https://wesley-young.github.io)
 
+-   __梦涵 LOVE の小窝__ ![avatar](https://heyuhan.huohuo.ink/upload/梦涵LOVE-2.jpg)
+
+    ---
+
+    一个一个小涵子的小 BLOG，一起来分享生活的小确幸吧~
+
+    [:octicons-arrow-right-24: 过去看看](https://heyuhan.huohuo.ink)
+
 > 期待你的加入 ~
 
 </div>
